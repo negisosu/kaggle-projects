@@ -1,0 +1,14 @@
+_local_only/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+.env.*
+kaggle.json
+*.csv
+*.zip
+*.gz
+*.pkl
+*.joblib

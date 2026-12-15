@@ -1,0 +1,13 @@
+# Main scikit-learn / boosting experiments; historical versions were not pinned.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+lightgbm
+xgboost
+catboost
+astropy
+jupyterlab
+# TensorFlow Decision Forests notebooks need a separate compatible environment; see README.

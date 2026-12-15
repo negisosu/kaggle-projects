@@ -1,0 +1,185 @@
+{
+  "collected_at": "2026-12-15",
+  "public_files": [
+    {
+      "path": "notebooks/kaggle/disaster.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--disaster.ipynb",
+      "sha256": "0b80115bf284e567c9ce1f6c3d710ac5f17b9f23540d6e2bf44eee9e37213cc0",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/disaster"
+    },
+    {
+      "path": "notebooks/kaggle/ec30c335dd.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--ec30c335dd.ipynb",
+      "sha256": "76595a10ddf058ac66613f9e0f2d1b321119973bbc16b5c58ba34c834f9f85dd",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/ec30c335dd"
+    },
+    {
+      "path": "notebooks/kaggle/health-lisk.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--health-lisk.ipynb",
+      "sha256": "814f87135a2f03394c75a12441465d64e3c04ab6431891833c65c0e7df7d784a",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/health-lisk"
+    },
+    {
+      "path": "notebooks/kaggle/notebook0325175df8.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--notebook0325175df8.ipynb",
+      "sha256": "093dffb373c1c352b351212904ac1b7ba76501067879aa727b24b86c95a60edb",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/notebook0325175df8"
+    },
+    {
+      "path": "notebooks/kaggle/notebook30bf5cea95.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--notebook30bf5cea95.ipynb",
+      "sha256": "760f31be914aa02d004acf43b656bdda9f2480a42dfdc1e034e5748b31d10064",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/notebook30bf5cea95"
+    },
+    {
+      "path": "notebooks/kaggle/notebook890da790e1.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--notebook890da790e1.ipynb",
+      "sha256": "bbf6ff06f822405c49bf5cb510e3b6b83eed540da2daf6c339f6493e75d2c15d",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/notebook890da790e1"
+    },
+    {
+      "path": "notebooks/kaggle/notebook8bafa32c41.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--notebook8bafa32c41.ipynb",
+      "sha256": "ad8ef2b8e8255db11347f088e78676adbcd6b32c7f94698fef2455e7aa397be1",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/notebook8bafa32c41"
+    },
+    {
+      "path": "notebooks/kaggle/notebook9dec4787d9.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--notebook9dec4787d9.ipynb",
+      "sha256": "3c3afa99fb3546f56dde80c81f53f79e44cfeb2c0051543c0b07d40dff864d59",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/notebook9dec4787d9"
+    },
+    {
+      "path": "notebooks/kaggle/start-book-2-4.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--start-book-2-4.ipynb",
+      "sha256": "3ea13f1635813023ed6e69d3025cf29fe001ad8c0e99b2c405320b209fcfd6f5",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/start-book-2-4"
+    },
+    {
+      "path": "notebooks/kaggle/start-book-2-5.ipynb",
+      "kind": "kaggle-download",
+      "source": "~/Downloads/kaggle-notebook-archive-20261215/negisosu--start-book-2-5.ipynb",
+      "sha256": "d83f13006953a67b3cfa94441f5ddccb43c3c3d7b0ab9a088b666a7c06a58de0",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/start-book-2-5"
+    },
+    {
+      "path": "notebooks/kaggle/ec30c335dd.draft.ipynb",
+      "kind": "kaggle-editor-draft",
+      "source": "~/Downloads/health-risk (1).ipynb",
+      "sha256": "ddb1e3b70452930ce2049bcbf951da20de549d12e04532473adf390e219c816c",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/ec30c335dd"
+    },
+    {
+      "path": "notebooks/local/5408_predicting-stellar-class.ipynb",
+      "kind": "local-recovered",
+      "source": "~/Downloads/5408_predicting-stellar-class.ipynb",
+      "sha256": "c8315129cce7b0c8d1dfe2804f9fbade58209f29ddbda95320e32214e012023e"
+    },
+    {
+      "path": "notebooks/local/Health Lisk.ipynb",
+      "kind": "local-recovered",
+      "source": "~/Downloads/Health Lisk.ipynb",
+      "sha256": "90203f3e1ed086f95d5c3612f23fbc3eb26abe9dae4f36cd7505f296a58741b2"
+    },
+    {
+      "path": "notebooks/local/s6e7.ipynb",
+      "kind": "local-recovered",
+      "source": "~/Downloads/s6e7.ipynb",
+      "sha256": "e21a0c3e0a3aaf247e4f4bc1945042ca3e0538765769b5d171e3ac999cff1246"
+    },
+    {
+      "path": "notebooks/local/カテゴリ変数 判定方法.ipynb",
+      "kind": "local-recovered",
+      "source": "~/Downloads/カテゴリ変数 判定方法.ipynb",
+      "sha256": "f87d0dbecdc46fd016ea5bbf03d538b5b511712faea2121dce6c1c6d836ae631"
+    },
+    {
+      "path": "notebooks/local/Disaster Analysis.ipynb",
+      "kind": "local-recovered",
+      "source": "~/Downloads/Disaster Analysis.ipynb",
+      "sha256": "213b9db2e7cd47aaa32fb96814b5fff63fbe8a3ab18651f23ed8a220e1fad159"
+    },
+    {
+      "path": "notebooks/local/notebook9dec4787d9.ipynb",
+      "kind": "local-recovered",
+      "source": "~/Downloads/notebook9dec4787d9.ipynb",
+      "sha256": "d5be9086d43c44ece16077a78feabdbdbaae44a5bd81a5f27076595eb1f1e001"
+    },
+    {
+      "path": "scripts/stellar-class/train_redshift_split_submission.py",
+      "kind": "local-recovered",
+      "source": "~/Downloads/train_redshift_split_submission.py",
+      "sha256": "6abaae99653f6f9c42fb8de0e7491c207c1c46c160806b9191b62ad42a7245d7"
+    },
+    {
+      "path": "scripts/student-health-risk/1.py",
+      "kind": "local-recovered",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/1.py",
+      "sha256": "7e1f00bdf0bc12ab070cdc786a15bafaca59291f2a2143e3f938345f4644ad68"
+    },
+    {
+      "path": "scripts/student-health-risk/2.py",
+      "kind": "local-recovered",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/2.py",
+      "sha256": "2a097101cef9ac85e22654f01ea9d3706319a566b898ee61db246ac007339375"
+    },
+    {
+      "path": "scripts/student-health-risk/3.py",
+      "kind": "local-recovered",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/3.py",
+      "sha256": "e77f16c54b51c7fdcd29e5f96af289cb785071af5d4089414b6341bb773d500b"
+    },
+    {
+      "path": "scripts/student-health-risk/4.py",
+      "kind": "local-recovered",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/4.py",
+      "sha256": "8a9e91a58d2cdfae71653c5b133ad4a4e1d5adff9aeb0582e81d95e4319bb925"
+    },
+    {
+      "path": "notes/4_py_description.md",
+      "kind": "local-notes",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/4_py_description.md",
+      "sha256": "09b5962c4670881ffa3fe9d896f0cbb8363b4ebafc9c6b0db8b005a78bdc61c4"
+    },
+    {
+      "path": "scripts/student-health-risk/5_ensemble.py",
+      "kind": "local-recovered",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/5_ensemble.py",
+      "sha256": "3d50df703db5e667243242623dd0acb698d87d8cd976d643639eb9e569f0d56e"
+    },
+    {
+      "path": "notes/competitions.md",
+      "kind": "local-notes",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/competitions.md",
+      "sha256": "1d6d2e7eae56ae9f34b78e53a126eaaf3ac699a427e47b0eab33d986b2ced7d4"
+    },
+    {
+      "path": "notes/memo.md",
+      "kind": "local-notes",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/memo.md",
+      "sha256": "997d8a4ac0ec0fc1f8c6cc25ee71000edb097ac58b28ab732af889848ab9cb7c"
+    },
+    {
+      "path": "notes/notebook9dec4787d9_summary.md",
+      "kind": "local-notes",
+      "source": "~/git/github.com/negisosu/machine_leaning/kaggle-health-risk/notebook9dec4787d9_summary.md",
+      "sha256": "2336fc759555b6bca4b29a0e4b37dc6074e11e13ef6f95bab3e9a0f2e026aa23"
+    },
+    {
+      "path": "notebooks/kaggle/start-book-2-5.draft.ipynb",
+      "kind": "kaggle-editor-draft",
+      "source": "~/Downloads/start-book-2-5 (1).ipynb",
+      "sha256": "9bedc66d7b4265a00406a88e8dc7a517bbd4d4fe2b24aab96b5d204e0ac67df0",
+      "kaggle_url": "https://www.kaggle.com/code/negisosu/start-book-2-5"
+    }
+  ]
+}
